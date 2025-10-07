@@ -1,0 +1,71 @@
+/* Tom's Skeleton Game — clean card UI with big timer */
+:root{
+  --bg:#f6f9ff;
+  --ink:#111;
+  --ink-dim:#444;
+  --accent:#2563eb;
+  --accent-2:#1e40af;
+  --ok:#16a34a;
+  --bad:#dc2626;
+  --card:#fff;
+  --border:#e5e7eb;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg) url('background.svg') center/cover no-repeat fixed;
+}
+#app{
+  max-width:950px;
+  margin:0 auto;
+  padding:24px 16px 64px;
+  backdrop-filter: blur(0.5px);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+h1{font-size:clamp(20px,3.5vw,32px);margin:0;font-weight:900;letter-spacing:.2px}
+h1 .turbo{color:#FF6F61}
+.timer{
+  font-weight:900;
+  font-size:clamp(24px,4.8vw,40px);
+  line-height:1;
+  padding:6px 10px;
+  background:#fff;
+  border:2px solid var(--border);
+  border-radius:12px;
+  min-width:180px;
+  text-align:center;
+}
+.msg{min-height:22px;margin:8px 0 16px;color:var(--ink-dim)}
+.card{
+  background:rgba(255,255,255,0.92);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,.06);
+}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.mode-btn{padding:14px;border:1px solid var(--border);border-radius:12px;background:#fff;font-weight:800;cursor:pointer;text-align:left}
+.mode-btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn-row.end{justify-content:flex-end;margin-top:12px}
+.btn{appearance:none;border:1px solid var(--border);background:#fff;color:#111;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer}
+.btn.small{padding:8px 12px;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent-2)}
+.btn:active{transform:translateY(1px)}
+.voice-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.chk{display:flex;align-items:center;gap:8px}
+.q{border-top:1px dashed var(--border);padding:12px 2px}
+.prompt-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.prompt{font-weight:800}
+.icon-btn{border:1px solid var(--border);background:#fff;border-radius:10px;padding:6px 8px;cursor:pointer}
+.q input{width:100%;padding:12px;border:2px solid var(--border);border-radius:12px;font-size:16px}
+.q input.good{border-color:var(--ok);background:#f0fdf4}
+.q input.bad{border-color:var(--bad);background:#fef2f2}
+.results{margin-top:16px}
+.result-summary{display:grid;gap:6px;margin-bottom:8px;background:#f8fafc;border:1px solid var(--border);padding:12px;border-radius:12px}
+.final-time{font-size:clamp(22px,4.5vw,36px);font-weight:900}
+ul{padding-left:18px;margin:8px 0}
+.correct{color:var(--ok)} .incorrect{color:var(--bad)}

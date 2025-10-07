@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tom's Skeleton Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <h1><span class="turbo">TURBO</span>: Tom's Skeleton Game</h1>
+      <div id="timer" aria-live="polite" class="timer">Time: 0s</div>
+    </header>
+
+    <p id="msg" class="msg" aria-live="polite"></p>
+
+    <section id="menu" class="card">
+      <p>This fast demo covers <strong>Higher Level Biology (Skeleton)</strong> with <strong>one-word or short-phrase answers</strong>. Use the speaker 🔊 to hear questions, or the mic 🎤 to dictate answers.</p>
+      <div id="levels" class="modes"></div>
+    </section>
+
+    <section id="game" class="card" style="display:none">
+      <div id="voice-bar" class="voice-bar" style="display:none">
+        <label class="chk"><input type="checkbox" id="auto-read"> Auto-read on focus</label>
+        <button id="read-all" class="btn small">🔊 Read all prompts</button>
+      </div>
+      <div id="questions"></div>
+      <div class="btn-row end">
+        <button id="submit" class="btn primary">Submit</button>
+        <button id="back-button" class="btn" style="display:none">Back to Menu</button>
+      </div>
+      <div id="results" class="results"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

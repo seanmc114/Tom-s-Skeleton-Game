@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8f1ff"/>
+      <stop offset="1" stop-color="#f7fff1"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <ellipse cx="900" cy="620" rx="220" ry="60" fill="#d8f5d0" stroke="#b3e3a7"/>
+  <circle cx="900" cy="620" r="10" fill="#333"/>
+  <line x1="980" y1="430" x2="980" y2="600" stroke="#333" stroke-width="4"/>
+  <polygon points="980,430 1040,455 980,480" fill="#ff6b6b"/>
+  <circle cx="400" cy="300" r="40" fill="#ffd6a1" stroke="#333"/>
+  <line x1="400" y1="340" x2="400" y2="520" stroke="#333" stroke-width="8"/>
+  <line x1="400" y1="400" x2="330" y2="470" stroke="#333" stroke-width="8"/>
+  <line x1="400" y1="400" x2="470" y2="470" stroke="#333" stroke-width="8"/>
+  <line x1="400" y1="520" x2="350" y2="640" stroke="#333" stroke-width="8"/>
+  <line x1="400" y1="520" x2="450" y2="640" stroke="#333" stroke-width="8"/>
+  <circle cx="330" cy="470" r="28" fill="#ff8a00" stroke="#a14b00" stroke-width="4"/>
+  <line x1="302" y1="470" x2="358" y2="470" stroke="#a14b00" stroke-width="3"/>
+  <line x1="330" y1="442" x2="330" y2="498" stroke="#a14b00" stroke-width="3"/>
+  <path d="M310 452 C330 465 330 475 310 488" fill="none" stroke="#a14b00" stroke-width="3"/>
+  <path d="M350 452 C330 465 330 475 350 488" fill="none" stroke="#a14b00" stroke-width="3"/>
+  <line x1="470" y1="470" x2="550" y2="430" stroke="#333" stroke-width="8"/>
+  <rect x="545" y="420" width="40" height="12" rx="3" fill="#666"/>
+</svg>
